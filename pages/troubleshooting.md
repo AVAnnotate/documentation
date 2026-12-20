@@ -8,28 +8,13 @@ The easiest way to troubleshoot AVAnnotate projects is by consulting the documen
 
 ## Check the Tags
 - Check the project's tags. All [tags](https://avannotate.github.io/documentation/pages/tags/) should include URL-safe characters such as alphanumeric [a-z A-Z] characters. Diacritics and accents, commas, hyphen, and numbers [0-9] are allowed, but no periods (.), apostrophes (‘), quotation marks (“), ampersands (&), or other non-alphanumeric characters. 
-<table>
-  <tr>
-    <th>Avoid</th>
-    <th>Use Instead</th>
-  </tr>
-  <tr>
-    <td>Jane's Narration</td>
-    <td>Jane Narrating</td>
-  </tr>
-  <tr>
-    <td>Jane&amp;lsquo;s Narration (may appear as “Jane’s Narration” in rich text)</td>
-    <td>Jane Narrating</td>
-  </tr>
-  <tr>
-    <td>Sale &amp; Trade</td>
-    <td>Sale and Trade</td>
-  </tr>
-  <tr>
-    <td>Sound. Diegetic</td>
-    <td>Diegetic Sound</td>
-  </tr>
-</table>  
+
+  | Avoid | Use Instead |
+  |-------|-------------|
+  | Jane's Narration | Jane Narrating |
+  | Jane&amp;lsquo;s Narration (may appear as "Jane's Narration" in rich text) | Jane Narrating |
+  | Sale &amp; Trade | Sale and Trade |
+  | Sound. Diegetic | Diegetic Sound | 
 
 - Tags can only be deleted on the backend through the tag manager. If annotations with a tag are deleted, the tag will remain in the project unless it is removed in the tag manager.
 - If these tag errors are updated in the backend tag manager, the tags will be fixed across all the annotations. Republish by selecting “Publish” in the Site Manager and waiting a few minutes for the site to build. 
@@ -54,6 +39,7 @@ The easiest way to troubleshoot AVAnnotate projects is by consulting the documen
 
 ## Check Before Deleting
 - There are some things in AVAnnotate that cannot be deleted without breaking the project. Search the documentation for “delete” before removing project elements to avoid accidentally disrupting the site’s functionality.  
+
 {: .note }
 > Example: The 'Default' annotation set *can* be renamed, but *cannot* be deleted. Once annotations are added to the event, *there must be at least one annotation set*. To delete the default annotation set (even when it is renamed), delete the event or create a new set and delete the default annotation set.
 
