@@ -11,6 +11,13 @@ In AVAnnotate, tags function as they do in other web applications. Tags are labe
 {: .warning }
 > Tags should ONLY comprise of URL-safe characters such as alphanumeric [a-z A-Z] characters with and without accents. Diacritics, commas, and numbers [0-9] are allowed, but no periods (.), apostrophes ('), quotation marks ("), ampersands (&), or other non-alphanumeric characters.
 
+  | Avoid | Use Instead |
+  |-------|-------------|
+  | Jane's Narration | Jane Narrating |
+  | Jane&amp;lsquo;s Narration (may appear as "Jane's Narration" in rich text) | Jane Narrating |
+  | Sale &amp; Trade | Sale and Trade |
+  | Sound. Diegetic | Diegetic Sound |  
+
 Tags and tag groups can be accessed in AVAnnotate in two places:
 1. Event pages: tags associated with an event's annotations can be viewed and used to filter annotations.
 ![Image 1](../../assets/eventpagetags.png)
