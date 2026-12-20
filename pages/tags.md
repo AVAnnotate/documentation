@@ -9,7 +9,7 @@ nav_order: 3
 In AVAnnotate, tags function as they do in other web applications. Tags are labels used in a published AVAnnotate project to index, organize, and discover topics in the annotations. Tags will always belong to a tag group, even if that group is not given a title in AVAnnotate (i.e., these tags will be automatically labeled as "Uncategorized" unless designated otherwise). 
 
 {: .warning }
-> Tags should ONLY be comprised of URL-safe characters such as alphanumeric [a-z A-Z] characters with and without accents. Diacritics, commas, and numbers [0-9] are allowed, but no periods (.), apostrophes ('), quotation marks ("), ampersands (&), or other non-alphanumeric characters.
+> Tags should ONLY comprise of URL-safe characters such as alphanumeric [a-z A-Z] characters with and without accents. Diacritics, commas, and numbers [0-9] are allowed, but no periods (.), apostrophes ('), quotation marks ("), ampersands (&), or other non-alphanumeric characters.
 
 Tags and tag groups can be accessed in AVAnnotate in two places:
 1. Event pages: tags associated with an event's annotations can be viewed and used to filter annotations.
