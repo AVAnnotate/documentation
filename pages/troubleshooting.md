@@ -11,7 +11,6 @@ The easiest way to troubleshoot AVAnnotate projects is by consulting the documen
 
   | Avoid | Use Instead |
   |-------|-------------|
-  | Jane's Narration | Jane Narrating |
   | Jane&amp;lsquo;s Narration (may appear as "Jane's Narration" in rich text) | Jane Narrating |
   | Sale &amp; Trade | Sale and Trade |
   | Sound. Diegetic | Diegetic Sound | 
